@@ -1,0 +1,66 @@
+{
+  "login": "Titoot",
+  "site": "https://titoot.dev",
+  "rss": "https://titoot.dev/rss.xml",
+  "title": "Titoot's Lair",
+  "role": "security researcher  ·  cybersecurity engineer",
+  "taglines": [
+    "Reverse engineering binaries more than I should.",
+    "Firmwares should be scared of me.",
+    "There's a old tail that says I dream in bits.",
+    "We are all just LLMs after all.",
+    "I really really really hate VMs. Get away from me pls."
+  ],
+  "links": [
+    { "text": "titoot.dev", "url": "https://titoot.dev", "primary": true },
+    { "text": "write-ups", "url": "https://titoot.dev/archive/" },
+    { "text": "LinkedIn", "url": "https://linkedin.com/in/titoot" },
+    { "text": "Discord", "url": "https://discord.com/users/916392914458927134" }
+  ],
+  "player": {
+    "status": "online · probably fighting a packer",
+    "focus": "Android · Windows · game engines · CTF rev",
+    "bars": [
+      { "label": "HP", "fill": 0.3, "note": "sleep: optional", "color": "#f85149" },
+      { "label": "MP", "fill": 0.95, "note": "caffeine" }
+    ]
+  },
+  "posts": 4,
+  "projects": {
+    "max": 6,
+    "topic": "showcase",
+    "wip_topic": "wip",
+    "overrides": {
+      "KeyDot": {
+        "kind": "godot key extractor",
+        "description": "Blazingly fast static Godot encryption key extractor. Pulls the key out of exe or WASM builds in milliseconds, without running the game.",
+        "tech": ["C++", "WASM", "Godot"]
+      },
+      "frida-stealth": {
+        "kind": "stay hidden from detection",
+        "description": "Stealth patches for Frida plus a collection of notes on evading instrumentation detection.",
+        "tech": ["Python", "Frida", "Android"]
+      },
+      "pita": {
+        "kind": "rhythm heaven asset extractor",
+        "description": "Asset extractor for Rhythm Heaven Groove (demo). Decodes zstd-compressed BC7 block-linear textures.",
+        "tech": ["Rust", "C API"]
+      },
+      "Lil-Miss-Wheats": {
+        "kind": "MSBT string table editor",
+        "description": "GUI editor for MSBT string table files, built for translating Rhythm Heaven Groove.",
+        "tech": ["Rust", "GUI"]
+      }
+    }
+  },
+  "ctfs": [
+    { "event": "ICMTC CTF Finals", "year": 2026, "rank": 1, "team": "CryH4rd3r" },
+    { "event": "CyCTF Luxor Finals", "year": 2026, "rank": 6, "team": "CryH4rd3r" },
+    { "event": "Cyber WarGames", "year": 2025, "rank": 12, "team": "0xGG" },
+    { "event": "ICMTC CTF Finals", "year": 2025, "rank": 4, "team": "0xGG" },
+    { "event": "ICMTC CTF Finals", "year": 2024, "rank": 5, "team": "Z3R0_D4YZ" },
+    { "event": "Cyber WarGames", "year": 2024, "rank": 21, "team": "Z3R0_D4YZ" },
+    { "event": "CyShield CTF", "year": 2023, "rank": 18, "team": "Z3R0_D4YZ" },
+    { "event": "Cyber WarGames", "year": 2023, "rank": 31, "team": "Z3R0_D4YZ" }
+  ]
+}
